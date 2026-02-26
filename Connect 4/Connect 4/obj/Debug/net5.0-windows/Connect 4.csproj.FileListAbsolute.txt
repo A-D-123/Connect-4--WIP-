@@ -1,0 +1,9 @@
+P:\Connect-4-tuff--main\Connect-4-tuff--main\Connect 4\Connect 4\obj\Debug\net5.0-windows\Connect 4.csproj.AssemblyReference.cache
+P:\Connect-4-tuff--main\Connect-4-tuff--main\Connect 4\Connect 4\obj\Debug\net5.0-windows\Connect_4.Game_Display.resources
+P:\Connect-4-tuff--main\Connect-4-tuff--main\Connect 4\Connect 4\obj\Debug\net5.0-windows\Connect_4.Menu.resources
+P:\Connect-4-tuff--main\Connect-4-tuff--main\Connect 4\Connect 4\obj\Debug\net5.0-windows\Connect_4.Properties.Resources.resources
+P:\Connect-4-tuff--main\Connect-4-tuff--main\Connect 4\Connect 4\obj\Debug\net5.0-windows\Connect 4.csproj.GenerateResource.cache
+P:\Connect-4-tuff--main\Connect-4-tuff--main\Connect 4\Connect 4\obj\Debug\net5.0-windows\Connect 4.GeneratedMSBuildEditorConfig.editorconfig
+P:\Connect-4-tuff--main\Connect-4-tuff--main\Connect 4\Connect 4\obj\Debug\net5.0-windows\Connect 4.AssemblyInfoInputs.cache
+P:\Connect-4-tuff--main\Connect-4-tuff--main\Connect 4\Connect 4\obj\Debug\net5.0-windows\Connect 4.AssemblyInfo.cs
+P:\Connect-4-tuff--main\Connect-4-tuff--main\Connect 4\Connect 4\obj\Debug\net5.0-windows\Connect 4.csproj.CoreCompileInputs.cache
